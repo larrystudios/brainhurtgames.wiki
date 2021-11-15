@@ -1,1 +1,1 @@
-Brain Hurt Games is a [more information needed]
+Brain Hurt Games is a game with questions specifically created to give you a headache. 
