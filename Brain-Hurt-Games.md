@@ -1,5 +1,5 @@
 # Introduction
-Brain Hurt Games is a game with multiple questions specifically created to give you a headache. Designed by [Larry Studios](https://github.com/larrystudios), this game was created in August 2020.
+Brain Hurt Games is a game with multiple questions specifically created to give you a headache. Designed by [[Larry Studios|larry-studios]], this game was created in August 2020.
 
 # History
 ## v1.0.0 until v2.4.1
