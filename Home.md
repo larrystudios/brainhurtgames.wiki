@@ -1,4 +1,4 @@
-# Welcome to the Brain Hurt Games Documentary!
+# Welcome to the Brain Hurt Games Wiki!
 
 ### Brain Hurt News
 Nothing here… for now ;)
