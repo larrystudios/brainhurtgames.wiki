@@ -1,1 +1,1 @@
-# Brain Hurt Games Documentary
+# Brain Hurt Games News
